@@ -1,0 +1,12 @@
+receptor = shigella_protein_perfect.pdbqt
+ligand = dihydropiperlonguminine.pdbqt
+
+center_x = -6.7434
+center_y = -11.6062
+center_z = -11.9471
+
+size_x = 25.0
+size_y = 25.0
+size_z = 25.0
+
+exhaustiveness = 8
