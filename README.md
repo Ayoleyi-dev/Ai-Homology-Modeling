@@ -11,8 +11,8 @@ This in silico study evaluates the binding affinity and pharmacokinetic profiles
 
 ## Key Findings
 * **Thermodynamic Superiority:** The complex polycyclic alkaloid Sanguinarine achieved a binding affinity of -8.3 kcal/mol, significantly outperforming the Ciprofloxacin baseline of -6.6 kcal/mol.
-* **Binding Interactions:** Sanguinarine establishes strong Pi-Alkyl interactions with active-site residues including ILE 129, LEU 120, LEU 107, LEU 124, and LEU 97[cite: 1].
-* **Pharmacokinetics:** Both Sanguinarine and Coptisine passed Lipinski’s Rule of 5 with zero violations[cite: 1]. Sanguinarine demonstrated favorable oral safety (LD50: 778 mg/kg, Class 4) and an absence of hepatotoxicity.
+* **Binding Interactions:** Sanguinarine establishes strong Pi-Alkyl interactions with active-site residues including ILE 129, LEU 120, LEU 107, LEU 124, and LEU 97.
+* **Pharmacokinetics:** Both Sanguinarine and Coptisine passed Lipinski’s Rule of 5 with zero violations. Sanguinarine demonstrated favorable oral safety (LD50: 778 mg/kg, Class 4) and an absence of hepatotoxicity.
 
 ## Structure-Activity Relationship (SAR)
 Analysis across the 88-compound library demonstrated a strong negative correlation (r = -0.49) between molecular weight and binding affinity, indicating that larger, rigid scaffolds form more stable complexes within the ipaH active site.
@@ -21,7 +21,6 @@ Analysis across the 88-compound library demonstrated a strong negative correlati
 Root
 │   README.md
 │
-├───Code
 ├───Data
 │   └───Structures
 │           5154_ligand.pdbqt
